@@ -1,0 +1,8 @@
+* [EIG off sur les graphes, introduction de Tiphaine Phe-Neau](https://medium.com/@BGuigal/janusgraph-python-9e8d6988c36c)
+* [EIG off graphe, bibliographie](https://annuel2.framapad.org/p/EIGOFF-23052018-graphes)
+* [Introduction to the graph technology landscape](https://linkurio.us/blog/introduction-graph-technologies-landscape/)
+* [On Graph Computing](https://markorodriguez.com/2013/01/09/on-graph-computing/)
+* [The Benefits of the Gremlin Graph Traversal Machine](https://www.datastax.com/dev/blog/the-benefits-of-the-gremlin-graph-traversal-machine)
+* [Tinkerpop documentation](http://tinkerpop.apache.org/)
+* [JanusGraph documentation](https://docs.janusgraph.org/latest/)
+* [JanusGraph & Python](https://medium.com/@BGuigal/janusgraph-python-9e8d6988c36c)
